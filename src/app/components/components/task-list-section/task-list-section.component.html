@@ -1,34 +1,35 @@
-<div
-  class="grid grid-flow-col auto-cols-[280px] w-full gap-6 sm:overflow-x-auto"
->
-  <div class="flex flex-col min-w-72">
-    <div class="flex gap-1 border-b border-[#D1D5DB] pb-1">
-      <strong>A Fazer</strong>
-      <div
-        class="w-6 h-6 rounded-full bg-black text-white flex items-center justify-center"
+<div class="p-3 mb-6 flex overflow-x-auto scrollbar-hidden">
+  <div class="flex flex-1 flex-col py-3 px-6 min-w-60 gap-8">
+    <div class="flex gap-1 border-b border-[#D1D5DB] pb-1 items-center">
+      <h1 class="font-bold">A Fazer</h1>
+      <span
+        class="rounded-full bg-black text-white text-xs font-semibold py-1 px-2"
       >
         0
-      </div>
+      </span>
+    </div>
+    <app-task-card />
+  </div>
+
+  <div class="flex flex-1 flex-col py-3 px-6 min-w-60">
+    <div class="flex gap-1 border-b border-[#D1D5DB] pb-1">
+      <h1 class="font-bold">A Fazer</h1>
+      <span
+        class="rounded-full bg-orange-400 text-white text-xs font-semibold py-1 px-2"
+      >
+        0
+      </span>
     </div>
   </div>
-  <div class="flex flex-col min-w-72">
+
+  <div class="flex flex-1 flex-col py-3 px-6 min-w-60">
     <div class="flex gap-1 border-b border-[#D1D5DB] pb-1">
-      <strong>Fazendo</strong>
-      <div
-        class="w-6 h-6 rounded-full bg-orange-400 text-white flex items-center justify-center"
+      <h1 class="font-bold">A Fazer</h1>
+      <span
+        class="rounded-full bg-green-500 text-white text-xs font-semibold py-1 px-2"
       >
         0
-      </div>
-    </div>
-  </div>
-  <div class="flex flex-col min-w-72">
-    <div class="flex gap-1 border-b border-[#D1D5DB] pb-1">
-      <strong>Concluído</strong>
-      <div
-        class="w-6 h-6 rounded-full bg-green-500 text-white flex items-center justify-center"
-      >
-        0
-      </div>
+      </span>
     </div>
   </div>
 </div>
